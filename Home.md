@@ -1,17 +1,17 @@
 Welcome to the Machin-Learning-Notes wiki!
 
-使用git bash时，中文字符不能正常显示。这个是由于Windows系统与github字符编码不一致造成的。Windows使用的字符编码是GB2312，是github上面是使用的是utf-8。解决方法如下：
-1、C:\Program Files\Git\etc\git-completion.bash：
+使用git bash时，中文字符不能正常显示。这个是由于Windows系统与github字符编码不一致造成的。Windows使用的字符编码是GB2312，是github上面是使用的是utf-8。解决方法如* 下：
+* 1、C:\Program Files\Git\etc\git-completion.bash：
 alias ls='ls --show-control-chars --color=auto'
 说明：使得在 Git Bash 中输入 ls 命令，可以正常显示中文文件名。
-2、C:\Program Files\Git\etc\inputrc：
+* 2、C:\Program Files\Git\etc\inputrc：
 set output-meta on
 set convert-meta off
 说明：使得在 Git Bash 中可以正常输入中文，比如中文的 commit log。
-3、C:\Program Files\Git\etc\profile：
+* 3、C:\Program Files\Git\etc\profile：
 export LESSCHARSET=utf-8
 说明：$ git log 命令不像其它 vcs 一样，n 条 log 从头滚到底，它会恰当地停在第一页，按 space 键再往后翻页。这是通过将 log 送给 less 处理实现的。以上即是设置 less 的字符编码，使得 $ git log 可以正常显示中文。其实，它的值不一定要设置为 utf-8，比如 latin1 也可以……。还有个办法是 $ git –no-pager log，在选项里禁止分页，则无需设置上面的选项。
-4、C:\Program Files\Git\etc\gitconfig：
+* 4、C:\Program Files\Git\etc\gitconfig：
 [gui]
 encoding = utf-8
 说明：我们的代码库是统一用的 utf-8，这样设置可以在 git gui 中正常显示代码中的中文。

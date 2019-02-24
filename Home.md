@@ -1,6 +1,8 @@
 Welcome to the Machin-Learning-Notes wiki!
 
 使用git bash时，中文字符不能正常显示。这个是由于Windows系统与github字符编码不一致造成的。Windows使用的字符编码是GB2312，是github上面是使用的是utf-8。解决方法如* 下：
+***
+
 * 1、C:\Program Files\Git\etc\git-completion.bash：
 `alias ls='ls --show-control-chars --color=auto'`
 说明：使得在 Git Bash 中输入 ls 命令，可以正常显示中文文件名。
